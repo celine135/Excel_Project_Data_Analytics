@@ -8,7 +8,7 @@
 
 - Data Validation  
 
-[First_Project](First Project.xlsx)  
+[First_Project](https://github.com/celine135/Excel_Project_Data_Analytics/blob/main/First_Project.xlsx)  
 
 **_In the second project these skills i used:**  
 
