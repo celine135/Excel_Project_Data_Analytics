@@ -22,5 +22,5 @@
 
 - Power Pivot
 
-[Second_Project](Second Project.xlsx)  
+[Second_Project](https://github.com/celine135/Excel_Project_Data_Analytics/blob/main/Second_Project.xlsx)  
 
