@@ -8,7 +8,7 @@
 
 - Data Validation  
 
-[<FirstProject>](First Project.xlsx)  
+[First_Project](First Project.xlsx)  
 
 **_In the second project these skills i used:**  
 
@@ -22,5 +22,5 @@
 
 - Power Pivot
 
-[<SecondProject>](Second Project.xlsx)  
+[Second_Project](Second Project.xlsx)  
 
